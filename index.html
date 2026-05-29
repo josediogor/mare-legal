@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<title>Política de Privacidade — Maré</title>
+<meta name="description" content="Política de privacidade do Maré, app de apoio à recuperação. Sem coleta de identidade, sem rastreamento, sem anúncios.">
+<style>
+  :root {
+    --bg: #05070d;
+    --ink: #f1eef9;
+    --ink2: #b8b3c8;
+    --ink3: #7d7a8c;
+    --violet: #7C5CFF;
+    --cyan: #5BE3F2;
+    --line: rgba(255,255,255,.08);
+    --surface: rgba(255,255,255,.03);
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    line-height: 1.6;
+  }
+  body {
+    background:
+      radial-gradient(900px 480px at 50% -120px, rgba(124,92,255,.18), transparent 70%),
+      var(--bg);
+    min-height: 100vh;
+  }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 72px 24px 96px;
+  }
+  header {
+    margin-bottom: 48px;
+  }
+  .kicker {
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--violet);
+    font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", monospace;
+    margin-bottom: 12px;
+  }
+  h1 {
+    font-size: 38px;
+    line-height: 1.1;
+    letter-spacing: -1px;
+    margin: 0 0 12px;
+    font-weight: 600;
+  }
+  .meta {
+    color: var(--ink3);
+    font-size: 13px;
+  }
+  h2 {
+    font-size: 20px;
+    letter-spacing: -.3px;
+    margin: 48px 0 12px;
+    font-weight: 600;
+  }
+  h3 {
+    font-size: 15px;
+    margin: 28px 0 8px;
+    color: var(--ink);
+    font-weight: 600;
+  }
+  p, li {
+    color: var(--ink2);
+    font-size: 15.5px;
+  }
+  a {
+    color: var(--cyan);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(91,227,242,.3);
+  }
+  a:hover { border-bottom-color: var(--cyan); }
+  ul {
+    padding-left: 22px;
+  }
+  ul li { margin-bottom: 6px; }
+  strong { color: var(--ink); font-weight: 600; }
+  .summary {
+    margin: 28px 0;
+    padding: 20px 22px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    color: var(--ink);
+    font-size: 16px;
+  }
+  hr {
+    border: 0;
+    height: 1px;
+    background: var(--line);
+    margin: 56px 0;
+  }
+  footer {
+    margin-top: 64px;
+    color: var(--ink3);
+    font-size: 12px;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="kicker">Maré · Política de Privacidade</div>
+  <h1>Política de Privacidade</h1>
+  <p class="meta">Última atualização: 28 de maio de 2026 · Responsável: Coco Studio (Brasil) · Contato: <a href="mailto:privacidade@cocostudio.com.br">privacidade@cocostudio.com.br</a></p>
+</header>
+
+<p class="summary"><strong>Resumo em uma frase.</strong> O Maré é um app de apoio à recuperação que não cria contas, não pede e-mail, não compartilha dados com anunciantes e não rastreia você. A maior parte das suas informações fica salva apenas no seu próprio iPhone.</p>
+
+<h2>1. Quem somos</h2>
+<p>O Maré é desenvolvido e operado pela Coco Studio, uma operação independente sediada em São Paulo, Brasil. Esta política descreve como tratamos as informações relacionadas ao uso do app no iOS, em conformidade com a Lei Geral de Proteção de Dados (LGPD, Lei nº 13.709/2018) e com as diretrizes de privacidade da App Store.</p>
+
+<h2>2. O que o Maré coleta</h2>
+
+<h3>2.1 Dados que ficam só no seu iPhone</h3>
+<p>O Maré salva localmente, no armazenamento do próprio aparelho (AsyncStorage do iOS), as seguintes informações:</p>
+<ul>
+  <li>Sua data de início ("primeiro dia limpo") e número de marés limpas.</li>
+  <li>Suas respostas no onboarding (gatilhos, motivações, âncora).</li>
+  <li>Seu registro diário de check-in de humor.</li>
+  <li>Histórico de marés surfadas (urgências) e de recaídas, com detalhes que você optar por registrar.</li>
+  <li>Notas pessoais que você escolher adicionar à memória do Faroleiro.</li>
+</ul>
+<p>Esses dados <strong>nunca saem do seu iPhone</strong>. Nem nós nem terceiros temos acesso a eles. Se você apagar o app ou redefinir o aparelho, eles são perdidos permanentemente.</p>
+
+<h3>2.2 Dados enviados ao Faroleiro</h3>
+<p>O Faroleiro é a função de coach do app. Quando você envia uma mensagem para ele, o conteúdo da sua conversa é enviado, anonimamente, para a nossa infraestrutura de servidor (Supabase) e, em seguida, encaminhado à OpenAI para gerar a resposta.</p>
+<ul>
+  <li><strong>O que é enviado:</strong> o texto da sua mensagem, o histórico recente da conversa atual e, opcionalmente, um pequeno contexto sobre você (gatilho mais difícil, o que costuma ajudar, nota pessoal que você escreveu) — apenas se você optou por compartilhar essa memória.</li>
+  <li><strong>O que NÃO é enviado:</strong> seu nome, e-mail, número de telefone, identificadores do aparelho, localização, ou qualquer outro dado pessoal direto. Não há login, então não temos como vincular sua conversa a você.</li>
+  <li><strong>Por que enviamos:</strong> porque sem isso o Faroleiro não consegue te responder.</li>
+  <li><strong>Por quanto tempo guardamos:</strong> as conversas <strong>não são armazenadas</strong> nos nossos servidores. São processadas em tempo real e descartadas. Você pode ver a conversa atual no app enquanto estiver aberta; ela fica salva apenas no seu iPhone.</li>
+</ul>
+
+<h3>2.3 Dados de compra (RevenueCat)</h3>
+<p>Para processar assinaturas e compras únicas (Maré Pro), o app usa a RevenueCat, que é a plataforma padrão de gestão de assinaturas iOS. A RevenueCat recebe:</p>
+<ul>
+  <li>Um identificador anônimo gerado pelo seu dispositivo (não é seu Apple ID, nem seu nome).</li>
+  <li>Status da sua assinatura (ativa, expirada, tipo de plano).</li>
+  <li>Eventos da compra (data, plano, renovação).</li>
+</ul>
+<p>A RevenueCat <strong>não recebe</strong> o conteúdo das suas conversas com o Faroleiro, seus registros de marés ou qualquer dado pessoal seu. A política de privacidade da RevenueCat está disponível em <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">revenuecat.com/privacy</a>.</p>
+<p>A cobrança em si é processada pela <strong>Apple via App Store</strong>, com os dados de pagamento do seu Apple ID. Nós nunca temos acesso ao número do seu cartão ou aos seus dados bancários.</p>
+
+<h3>2.4 Dados de diagnóstico do iOS</h3>
+<p>O sistema operacional da Apple pode coletar dados de diagnóstico do aparelho (travamentos, desempenho) se você tiver autorizado isso nas Configurações do iOS. Esses dados vão direto da Apple para nós em formato agregado e anônimo, e usamos apenas para corrigir bugs. Você pode desativar isso a qualquer momento em Ajustes → Privacidade e Segurança → Análise e Melhorias.</p>
+
+<h2>3. O que o Maré NÃO coleta nem faz</h2>
+<ul>
+  <li>Não coletamos seu nome, e-mail, telefone, endereço, ou qualquer dado de identificação pessoal direta.</li>
+  <li>Não pedimos acesso a contatos, fotos, microfone, câmera, calendário, localização, saúde ou rede.</li>
+  <li>Não usamos cookies, pixels de rastreamento, ou SDKs de analytics de terceiros (sem Google Analytics, Facebook SDK, Mixpanel, ou similares).</li>
+  <li>Não compartilhamos, vendemos ou alugamos seus dados para anunciantes, brokers ou qualquer outra empresa para fins de marketing.</li>
+  <li>Não usamos seus dados para treinar modelos de inteligência artificial.</li>
+  <li>Não fazemos perfilamento publicitário (App Tracking Transparency: o Maré não rastreia você entre apps ou sites).</li>
+</ul>
+
+<h2>4. Compartilhamento com terceiros</h2>
+<p>Os únicos terceiros que processam dados do Maré, e exclusivamente para viabilizar o funcionamento do app, são:</p>
+<ul>
+  <li><strong>Supabase</strong> (hospedagem do servidor que intermedeia o Faroleiro): <a href="https://supabase.com/privacy" target="_blank" rel="noopener">supabase.com/privacy</a></li>
+  <li><strong>OpenAI</strong> (geração das respostas do Faroleiro, sob o nosso uso da API): <a href="https://openai.com/policies/privacy-policy" target="_blank" rel="noopener">openai.com/policies/privacy-policy</a>. A OpenAI, conforme a política comercial atual da API, não usa o conteúdo das conversas para treinar modelos.</li>
+  <li><strong>RevenueCat</strong> (gestão de assinaturas): <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">revenuecat.com/privacy</a></li>
+  <li><strong>Apple</strong> (App Store, processamento de pagamento e métricas agregadas do iOS).</li>
+</ul>
+<p>Não há outros parceiros, integrações ou destinos.</p>
+
+<h2>5. Transferência internacional de dados</h2>
+<p>Os servidores da Supabase, OpenAI e RevenueCat estão localizados fora do Brasil (principalmente nos Estados Unidos). Ao usar o Maré, você consente com essa transferência, que ocorre exclusivamente para os fins descritos acima. As empresas envolvidas estão sujeitas a contratos e padrões de proteção compatíveis com a LGPD e o GDPR.</p>
+
+<h2>6. Seus direitos (LGPD)</h2>
+<p>Como o Maré não armazena seus dados pessoais nos nossos servidores, a forma mais direta de exercer seus direitos é:</p>
+<ul>
+  <li><strong>Acesso e portabilidade:</strong> seus dados estão no seu iPhone. Você pode visualizá-los dentro do próprio app, especialmente na aba "O Farol" e em "Suas Marés".</li>
+  <li><strong>Exclusão:</strong> apague o app do iPhone. Tudo o que estava salvo localmente desaparece com ele. Não há cópia em nossos servidores.</li>
+  <li><strong>Cancelamento da assinatura:</strong> Ajustes do iPhone → seu nome no topo → Assinaturas → Maré → Cancelar Assinatura. Isso interrompe novas cobranças. A política de reembolso é a da Apple.</li>
+  <li><strong>Outros direitos:</strong> se quiser exercer qualquer outro direito previsto na LGPD (correção, oposição, informação), escreva para <a href="mailto:privacidade@cocostudio.com.br">privacidade@cocostudio.com.br</a>. Responderemos em até 15 dias.</li>
+</ul>
+
+<h2>7. Crianças e adolescentes</h2>
+<p>O Maré é destinado a maiores de 18 anos. Não coletamos conscientemente dados de menores de 18 anos. Se você é responsável e acredita que um menor sob seus cuidados forneceu dados ao app, escreva para <a href="mailto:privacidade@cocostudio.com.br">privacidade@cocostudio.com.br</a> e tomaremos as medidas cabíveis.</p>
+
+<h2>8. Segurança</h2>
+<p>Empregamos medidas técnicas razoáveis para proteger os dados em trânsito (HTTPS/TLS em todas as comunicações) e seguimos as melhores práticas dos provedores que usamos (Supabase, OpenAI, RevenueCat, Apple). Como praticamente não armazenamos seus dados, a maior parte do risco está, na verdade, no próprio dispositivo — proteja o seu iPhone com senha forte, Face ID/Touch ID, e mantenha o iOS atualizado.</p>
+
+<h2>9. Conteúdo sensível e segurança em crises</h2>
+<p>O Maré aborda recuperação de comportamentos compulsivos, um tema sensível. Se em alguma interação com o Faroleiro identificarmos sinais de crise mais grave (risco a você ou a outra pessoa), o Faroleiro pode sugerir, dentro da resposta, o contato com o <strong>CVV (Centro de Valorização da Vida)</strong> pelo telefone <strong>188</strong>, gratuito, 24h, em todo o Brasil.</p>
+<p>Não somos um serviço de emergência médica nem psicológica.</p>
+
+<h2>10. Alterações nesta política</h2>
+<p>Podemos atualizar esta política. Quando houver mudança material, avisaremos dentro do próprio app antes da mudança entrar em vigor. A data de "última atualização" no topo desta página sempre indica a versão vigente.</p>
+
+<h2>11. Contato e encarregado de dados (DPO)</h2>
+<p>Em conformidade com o art. 41 da LGPD, o encarregado pelo tratamento de dados pessoais no Coco Studio pode ser contatado em:</p>
+<p><strong>E-mail:</strong> <a href="mailto:privacidade@cocostudio.com.br">privacidade@cocostudio.com.br</a></p>
+<p>Responderemos a solicitações de titulares em até 15 dias corridos.</p>
+
+<h2>12. Foro e legislação aplicável</h2>
+<p>Esta política é regida pela legislação brasileira. Eventuais conflitos serão dirimidos no foro da comarca de São Paulo/SP.</p>
+
+<hr>
+<footer>© Coco Studio · Maré · São Paulo, Brasil</footer>
+</main>
+</body>
+</html>
